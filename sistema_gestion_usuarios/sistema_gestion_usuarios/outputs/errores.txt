@@ -1,0 +1,4 @@
+Línea 2: Maria,-52,2026-06-12 16:31:21 -> edad negativa
+Línea 4: ,23,2026-06-12 16:31:38 -> nombre vacío
+Línea 6: Felipe,148,2026-06-12 16:32:22 -> edad mayor a 120
+Línea 8: Andres,31,2026-06-12 16:32:3157fb5044-45d2-4c72-84a7-c79e7cac3c9e,Sergio,31,2026-06-15 21:02:41 -> formato incorrecto
